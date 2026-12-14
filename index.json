@@ -138,7 +138,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.3.4",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-screenshot-insert",
                                                             "commit":  "31bff954ba6933cb50d98882657491cbc5b76504",
@@ -172,7 +172,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.3",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-prompt-enhance",
                                                             "commit":  "a4e0e5ddec4660a463ae850f2f11b49b05461b5d",
@@ -206,11 +206,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.5.0",
-                                             "publishTimestamp":  1797318664,
+                                             "version":  "1.5.1",
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deepseek-usage",
-                                                            "commit":  "47199ca41ec04f9b1a1d7d6f2db323dac969ad95",
+                                                            "commit":  "6e3ce4fee904b2d351bf176c8482ebe23dcce7f8",
                                                             "type":  "git"
                                                         }
                                          }
@@ -242,7 +242,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.6",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-preview-popout",
                                                             "commit":  "fe4d59397bc420049d2b1d83758bfb27b2f33125",
@@ -277,7 +277,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.5",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-menu",
                                                             "commit":  "b43670efd70cbe870e1f7aed380a42faab96fac2",
@@ -312,7 +312,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.2",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-link-route",
                                                             "commit":  "b3f2f67193ef45d98964efefacacc428455cd1bb",
@@ -346,7 +346,7 @@
                         "versions":  [
                                          {
                                              "version":  "3.0.4",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-session-delete-v3",
                                                             "commit":  "b65d0ddf31b49678d1ea56cf274af821f4e0cecc",
@@ -381,7 +381,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.2.0",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-token-usage-display",
                                                             "commit":  "d49b5d0f7b2b05ff244d6480b42520156702e5f6",
@@ -415,7 +415,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.3",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-browser-control",
                                                             "commit":  "4b4e9b158de7a31564ad81025c8d3ba5d5bbc34e",
@@ -450,7 +450,7 @@
                         "versions":  [
                                          {
                                              "version":  "0.1.3",
-                                             "publishTimestamp":  1797318664,
+                                             "publishTimestamp":  1797318931,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-wechat-bridge",
                                                             "commit":  "f20e091af8d44d8827e357114ad86b77189c747d",
