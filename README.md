@@ -15,8 +15,8 @@ https://raw.githubusercontent.com/abcrabbit/dsh-plugin-index/main/index.json
 
 - dsh-plugin-screenshot-insert — 截图标注并插入输入框
 - dsh-plugin-prompt-enhance — 提示词增强
-- dsh-plugin-deepseek-usage — 余额与 Token 用量面板
+- dsh-plugin-deepseek-usage — 余额与用量面板：余额、Token 消耗与五平台余额
 - dsh-plugin-preview-popout — 预览面板拖出独立窗口
 - dsh-plugin-deliverable-menu — 交付物文件悬浮菜单
 - dsh-plugin-deliverable-link-route — 交付物链接路由
-- dsh-plugin-session-delete-v3 — 删除会话
+- dsh-plugin-session-delete-v3 — 会话删除队列

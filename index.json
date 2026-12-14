@@ -113,11 +113,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.3.1",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "1.3.4",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-screenshot-insert",
-                                                            "commit":  "4237e69bb4500c507cc5ca5ea8aaf696d95e101d",
+                                                            "commit":  "31bff954ba6933cb50d98882657491cbc5b76504",
                                                             "type":  "git"
                                                         }
                                          }
@@ -126,7 +126,7 @@
                     {
                         "name":  "dsh-plugin-prompt-enhance",
                         "title":  {
-                                      "en":  "Prompt Enhance",
+                                      "en":  "Prompt enhance",
                                       "zh":  "提示词增强"
                                   },
                         "description":  {
@@ -147,11 +147,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.1",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "1.0.3",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-prompt-enhance",
-                                                            "commit":  "7c751f824e51ca20ca4b3e919d6d338851fa4742",
+                                                            "commit":  "a4e0e5ddec4660a463ae850f2f11b49b05461b5d",
                                                             "type":  "git"
                                                         }
                                          }
@@ -160,8 +160,8 @@
                     {
                         "name":  "dsh-plugin-deepseek-usage",
                         "title":  {
-                                      "en":  "Balance / Token usage",
-                                      "zh":  "余额 / Token 用量"
+                                      "en":  "Balance and usage",
+                                      "zh":  "余额与用量"
                                   },
                         "description":  {
                                             "en":  "Adds a Balance/Token entry at the sidebar foot and shows the DeepSeek account full usage history, the UncensoredLLM relay balance and its local token usage: balance, spend, tokens and request counts, filterable by date, API key and model; both provider balances refresh about every 2 hours.",
@@ -182,11 +182,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.2.2",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "1.3.2",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deepseek-usage",
-                                                            "commit":  "2fd8982f6baee455962fcfded715b0da6622849b",
+                                                            "commit":  "f792903f9b4a5fd96b7f131e1672c7b22aaca5ac",
                                                             "type":  "git"
                                                         }
                                          }
@@ -217,11 +217,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.2",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "1.0.5",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-preview-popout",
-                                                            "commit":  "b0173feedc9b436df2612e262f7675364ae7d134",
+                                                            "commit":  "cfcbb56d44dd34c208759e2759b239be86402334",
                                                             "type":  "git"
                                                         }
                                          }
@@ -230,7 +230,7 @@
                     {
                         "name":  "dsh-plugin-deliverable-menu",
                         "title":  {
-                                      "en":  "Deliverable Hover Menu",
+                                      "en":  "Deliverable hover menu",
                                       "zh":  "交付物悬浮菜单"
                                   },
                         "description":  {
@@ -252,11 +252,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.1",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "1.0.5",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-menu",
-                                                            "commit":  "f356d032236c578e48696a71ac69774b024d966b",
+                                                            "commit":  "b43670efd70cbe870e1f7aed380a42faab96fac2",
                                                             "type":  "git"
                                                         }
                                          }
@@ -265,7 +265,7 @@
                     {
                         "name":  "dsh-plugin-deliverable-link-route",
                         "title":  {
-                                      "en":  "Deliverable Link Actions",
+                                      "en":  "Deliverable link actions",
                                       "zh":  "交付物链接操作"
                                   },
                         "description":  {
@@ -287,11 +287,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.0",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "1.0.2",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-link-route",
-                                                            "commit":  "2e014e3f4fd67c9f9272eeb9a2aae5600891dd63",
+                                                            "commit":  "b3f2f67193ef45d98964efefacacc428455cd1bb",
                                                             "type":  "git"
                                                         }
                                          }
@@ -300,7 +300,7 @@
                     {
                         "name":  "dsh-plugin-session-delete-v3",
                         "title":  {
-                                      "en":  "Session Delete Queue",
+                                      "en":  "Session delete queue",
                                       "zh":  "会话删除队列"
                                   },
                         "description":  {
@@ -321,11 +321,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "3.0.2",
-                                             "publishTimestamp":  1795307929,
+                                             "version":  "3.0.4",
+                                             "publishTimestamp":  1797268920,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-session-delete-v3",
-                                                            "commit":  "60f8d4ec7e70f6d5377fcc7456659a5f17a9b223",
+                                                            "commit":  "b65d0ddf31b49678d1ea56cf274af821f4e0cecc",
                                                             "type":  "git"
                                                         }
                                          }
