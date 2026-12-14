@@ -20,3 +20,6 @@ https://raw.githubusercontent.com/abcrabbit/dsh-plugin-index/main/index.json
 - dsh-plugin-deliverable-menu — 交付物文件悬浮菜单
 - dsh-plugin-deliverable-link-route — 交付物链接路由
 - dsh-plugin-session-delete-v3 — 会话删除队列
+- dsh-plugin-token-usage-display — 会话费用（按模型计价、可点开看明细）
+- dsh-plugin-browser-control — 浏览器控制（真实 Chrome 扩展）
+- dsh-plugin-wechat-bridge — 微信桥接（企业微信）

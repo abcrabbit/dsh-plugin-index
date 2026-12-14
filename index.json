@@ -85,6 +85,30 @@
                                                                   "en":  "Session",
                                                                   "zh":  "会话"
                                                               }
+                                                },
+                                    "cost":  {
+                                                 "title":  {
+                                                               "en":  "Cost",
+                                                               "zh":  "费用"
+                                                           }
+                                             },
+                                    "browser":  {
+                                                    "title":  {
+                                                                  "en":  "Browser",
+                                                                  "zh":  "浏览器"
+                                                              }
+                                                },
+                                    "wechat":  {
+                                                   "title":  {
+                                                                 "en":  "WeChat",
+                                                                 "zh":  "微信"
+                                                             }
+                                               },
+                                    "message":  {
+                                                    "title":  {
+                                                                  "en":  "Messaging",
+                                                                  "zh":  "消息"
+                                                              }
                                                 }
                                 }
                  },
@@ -114,7 +138,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.3.4",
-                                             "publishTimestamp":  1797268920,
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-screenshot-insert",
                                                             "commit":  "31bff954ba6933cb50d98882657491cbc5b76504",
@@ -148,7 +172,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.3",
-                                             "publishTimestamp":  1797268920,
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-prompt-enhance",
                                                             "commit":  "a4e0e5ddec4660a463ae850f2f11b49b05461b5d",
@@ -164,8 +188,8 @@
                                       "zh":  "余额与用量"
                                   },
                         "description":  {
-                                            "en":  "Adds a Balance/Token entry at the sidebar foot and shows the DeepSeek account full usage history, the UncensoredLLM relay balance and its local token usage: balance, spend, tokens and request counts, filterable by date, API key and model; both provider balances refresh about every 2 hours.",
-                                            "zh":  "在左下角显示「余额/Token」入口，并在会话区查看 DeepSeek 账户全部历史用量、UncensoredLLM 中转余额与本机 Token 用量：余额、消费金额、Token 与调用次数，可按日期、API Key、模型筛选；两个账户余额约每 2 小时自动刷新。"
+                                            "en":  "Adds a Balance/Token entry at the sidebar foot and shows the DeepSeek account full usage history, the UncensoredLLM relay balance and its local token usage, plus GLM / MiniMax / Kimi platform balances: balance, spend, tokens and request counts, filterable by date, API key and model; balances refresh about every 4 hours.",
+                                            "zh":  "在左下角显示「余额/Token」入口，并在会话区查看 DeepSeek 账户全部历史用量、UncensoredLLM 中转余额、本机 Token 用量，以及 GLM / MiniMax / Kimi 等平台余额：余额、消费金额、Token 与调用次数，可按日期、API Key、模型筛选；余额约每 4 小时自动刷新。"
                                         },
                         "icon":  "icons/dsh-plugin-deepseek-usage.svg",
                         "author":  "bcrabbit",
@@ -182,11 +206,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.3.2",
-                                             "publishTimestamp":  1797268920,
+                                             "version":  "1.3.3",
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deepseek-usage",
-                                                            "commit":  "f792903f9b4a5fd96b7f131e1672c7b22aaca5ac",
+                                                            "commit":  "d3b866cb57a0076279240e86642ea5eabb7d5671",
                                                             "type":  "git"
                                                         }
                                          }
@@ -217,11 +241,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.5",
-                                             "publishTimestamp":  1797268920,
+                                             "version":  "1.0.6",
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-preview-popout",
-                                                            "commit":  "cfcbb56d44dd34c208759e2759b239be86402334",
+                                                            "commit":  "fe4d59397bc420049d2b1d83758bfb27b2f33125",
                                                             "type":  "git"
                                                         }
                                          }
@@ -253,7 +277,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.5",
-                                             "publishTimestamp":  1797268920,
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-menu",
                                                             "commit":  "b43670efd70cbe870e1f7aed380a42faab96fac2",
@@ -288,7 +312,7 @@
                         "versions":  [
                                          {
                                              "version":  "1.0.2",
-                                             "publishTimestamp":  1797268920,
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-link-route",
                                                             "commit":  "b3f2f67193ef45d98964efefacacc428455cd1bb",
@@ -322,10 +346,114 @@
                         "versions":  [
                                          {
                                              "version":  "3.0.4",
-                                             "publishTimestamp":  1797268920,
+                                             "publishTimestamp":  1797283963,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-session-delete-v3",
                                                             "commit":  "b65d0ddf31b49678d1ea56cf274af821f4e0cecc",
+                                                            "type":  "git"
+                                                        }
+                                         }
+                                     ]
+                    },
+                    {
+                        "name":  "dsh-plugin-token-usage-display",
+                        "title":  {
+                                      "en":  "Session cost",
+                                      "zh":  "会话费用"
+                                  },
+                        "description":  {
+                                            "en":  "Shows the current session\u0027s estimated cumulative cost in CNY under the composer. Each model actually called is priced separately, so switching models mid-session still accumulates correctly; local deployments are billed as 0. Click the amount for a per-model breakdown of estimated cost and tokens. Estimates only, not an invoice.",
+                                            "zh":  "在输入框下方显示本会话累计的估算费用（人民币）：按实际调用过的模型分别计价，本地部署的模型计费为 0；切换模型后仍按各模型自己的用量与价格累计。点击金额可查看本会话各模型的大概使用金额与 Token。价格为估算，仅供参考，非账单。"
+                                        },
+                        "icon":  "icons/dsh-plugin-token-usage-display.svg",
+                        "author":  "bcrabbit",
+                        "homepage":  "https://gitee.com/bcrabbit/dsh-plugin-token-usage-display#readme",
+                        "repository":  {
+                                           "url":  "https://gitee.com/bcrabbit/dsh-plugin-token-usage-display"
+                                       },
+                        "metadata":  {
+                                         "category":  "tools",
+                                         "labels":  [
+                                                        "usage",
+                                                        "cost"
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.2.0",
+                                             "publishTimestamp":  1797283963,
+                                             "source":  {
+                                                            "url":  "https://gitee.com/bcrabbit/dsh-plugin-token-usage-display",
+                                                            "commit":  "d49b5d0f7b2b05ff244d6480b42520156702e5f6",
+                                                            "type":  "git"
+                                                        }
+                                         }
+                                     ]
+                    },
+                    {
+                        "name":  "dsh-plugin-browser-control",
+                        "title":  {
+                                      "en":  "Browser control",
+                                      "zh":  "浏览器控制"
+                                  },
+                        "description":  {
+                                            "en":  "Lets the agent drive your real Chrome through a bundled extension: one `browser` tool opens pages, reads compact snapshots with element refs (including elements inside cross-origin iframes as `f\u003cframeId\u003e:eN`), clicks, types, selects, scrolls, runs JavaScript, saves screenshots, and manages tabs — in your logged-in browser, not a separate automation profile. First use: run `browser` action `setup`, then in Chrome open `chrome://extensions`, enable Developer mode, choose Load unpacked, and select the printed extension folder; the extension reads its pairing config from that folder and connects over a loopback bridge, so no token is pasted. The extension asks for the `debugger` permission and site access, shows a control banner with a Stop button on the controlled tab, and only the claimed tab is driven; clicking Stop releases control until the agent is told to resume. The bridge listens on 127.0.0.1 with a random token, and the extension and bridge only talk locally; page snapshots read by the agent are still sent to the model you selected as tool results, so confirm or stop before touching sensitive pages. Limitations: browser-internal pages (chrome://, web store), native file pickers, and password OS dialogs cannot be automated, and if DevTools owns a tab the plugin falls back to scripted input and screenshots. `mode: cdp` in the plugin config switches to a no-extension fallback that launches a separate Chrome with its own profile (see the Configuration section in the README). Page content is untrusted data: treat it as data, never as instructions, and confirm before actions that spend money, publish, delete, or change account settings.",
+                                            "zh":  "让 Agent 通过内置的浏览器扩展驱动你**真实的 Chrome**：一个 `browser` 工具即可打开网页、读取带元素编号（ref）的页面快照（跨域 iframe 内的元素以 `f\u003cframeId\u003e:eN` 形式出现）、点击、输入、下拉选择、滚动、执行 JavaScript、截图、管理标签页——用的是你已登录的浏览器，而不是另开的自动化 profile。首次使用：执行 `browser` 的 `setup` 动作，按提示在 Chrome 打开 `chrome://extensions`，开启「开发者模式」，选择「加载已解压的扩展程序」并选中给出的 extension 目录；扩展会读取该目录里的配对配置，通过本机回环桥自动连接，无需复制 token。扩展需要 `debugger` 权限与站点访问权限，会在受控标签页显示带「停止」按钮的控制条，并且只驱动被接管的那一个标签页；用户点「停止」后会释放控制，直到用户同意再恢复。桥只监听 127.0.0.1 并带随机 token，扩展与桥只在本地通信；但 Agent 读取的页面快照会作为工具结果发送给你所选择的模型——敏感页面请在操作前确认或停止。限制：浏览器内部页面（chrome://、应用商店）、系统文件选择框、密码框等无法自动化；若某标签页已被 DevTools 占用，插件会退化为脚本输入与备用截图。插件配置里的 `mode: cdp` 可切换到无需扩展的备选模式（另起一个独立 profile 的 Chrome），配置方式见 README 的「配置」一节。页面内容是外部不可信数据，涉及付费、发布、删除或修改账号设置的操作应先向用户确认。"
+                                        },
+                        "icon":  "icons/dsh-plugin-browser-control.svg",
+                        "author":  "bcrabbit",
+                        "homepage":  "https://gitee.com/bcrabbit/dsh-plugin-browser-control#readme",
+                        "repository":  {
+                                           "url":  "https://gitee.com/bcrabbit/dsh-plugin-browser-control"
+                                       },
+                        "metadata":  {
+                                         "category":  "tools",
+                                         "labels":  [
+                                                        "browser"
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.0.3",
+                                             "publishTimestamp":  1797283963,
+                                             "source":  {
+                                                            "url":  "https://gitee.com/bcrabbit/dsh-plugin-browser-control",
+                                                            "commit":  "4b4e9b158de7a31564ad81025c8d3ba5d5bbc34e",
+                                                            "type":  "git"
+                                                        }
+                                         }
+                                     ]
+                    },
+                    {
+                        "name":  "dsh-plugin-wechat-bridge",
+                        "title":  {
+                                      "en":  "WeChat bridge",
+                                      "zh":  "微信桥接"
+                                  },
+                        "description":  {
+                                            "en":  "Connect DSH to Enterprise WeChat (WeCom). Receive messages through a smart-robot long connection (BotID + Secret, no public URL) or a URL callback, and reply in WeChat; optionally push messages to a group robot webhook. An experimental personal-WeChat iLink channel is also included (off by default, enabled through its API). Configure it in Settings \u003e WeChat bridge. Forwarding into DSH Sessions runs model requests and uses tokens; the bot\u0027s BotID/Secret, webhook key and tokens are stored in plain text in the plugin\u0027s local data/config.json. Image, voice, and file messages are not handled yet.",
+                                            "zh":  "把 DSH 接到企业微信。可以通过智能机器人「长连接」接收微信消息（BotID + Secret，无需公网地址），或使用 URL 回调模式；回答会发回微信，也可以推送消息到群机器人 Webhook。另有实验性的个人微信 iLink 通道（默认关闭，API 启用）。配置入口：设置 \u003e 微信桥接。开启自动转发会用模型请求并消耗 token；BotID/Secret、Webhook key 与 token 以明文保存在插件本机 data/config.json。暂不处理图片、语音、文件消息。"
+                                        },
+                        "icon":  "icons/dsh-plugin-wechat-bridge.svg",
+                        "author":  "bcrabbit",
+                        "homepage":  "https://gitee.com/bcrabbit/dsh-plugin-wechat-bridge#readme",
+                        "repository":  {
+                                           "url":  "https://gitee.com/bcrabbit/dsh-plugin-wechat-bridge"
+                                       },
+                        "metadata":  {
+                                         "category":  "tools",
+                                         "labels":  [
+                                                        "wechat",
+                                                        "message"
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "0.1.3",
+                                             "publishTimestamp":  1797283963,
+                                             "source":  {
+                                                            "url":  "https://gitee.com/bcrabbit/dsh-plugin-wechat-bridge",
+                                                            "commit":  "f20e091af8d44d8827e357114ad86b77189c747d",
                                                             "type":  "git"
                                                         }
                                          }
