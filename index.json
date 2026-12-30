@@ -137,11 +137,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.3.5",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.3.6",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-screenshot-insert",
-                                                            "commit":  "c5e164bd3d0bde14cd86527c989209df76383084",
+                                                            "commit":  "27aeb7f6c418c9cd0ac7fbb72402d1e69879ee38",
                                                             "type":  "git"
                                                         }
                                          }
@@ -171,11 +171,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.4",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.0.5",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-prompt-enhance",
-                                                            "commit":  "b732848c69a006d6389ffc8ff069da1d3cac4048",
+                                                            "commit":  "42e89862235ab28a313a6704ffcd5b2708ff5365",
                                                             "type":  "git"
                                                         }
                                          }
@@ -206,11 +206,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.5.2",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.5.3",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deepseek-usage",
-                                                            "commit":  "58c00b797cc4ca400af6051243effb789859fe41",
+                                                            "commit":  "1cecbd9ffaf103ad766de6e14c8b0bcc64d61d26",
                                                             "type":  "git"
                                                         }
                                          }
@@ -241,11 +241,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.7",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.0.8",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-preview-popout",
-                                                            "commit":  "42299e7057941d7bee06a51ce5a4fdcdd60402e8",
+                                                            "commit":  "7843019cc76cedbeaa454c8c0cf4acb3b2317b4f",
                                                             "type":  "git"
                                                         }
                                          }
@@ -276,11 +276,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.6",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.0.7",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-menu",
-                                                            "commit":  "a843f64d52a7665742fd2d72da99f83e119e349c",
+                                                            "commit":  "86df36fe4a7ec39ddfb341be0e5185996710dc92",
                                                             "type":  "git"
                                                         }
                                          }
@@ -311,11 +311,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.3",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.0.4",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-deliverable-link-route",
-                                                            "commit":  "2f23255a88826163979d85e312443e14856037b0",
+                                                            "commit":  "dfb6e9051a259cfdd91c6465a763606de736979f",
                                                             "type":  "git"
                                                         }
                                          }
@@ -345,11 +345,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "3.0.5",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "3.0.6",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-session-delete-v3",
-                                                            "commit":  "8b8aac9914ba4eee5c52548bacd906a506388d50",
+                                                            "commit":  "f77f69e753c826fd43192b091cb5f3afaa780fd3",
                                                             "type":  "git"
                                                         }
                                          }
@@ -380,11 +380,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.2.1",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.2.2",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-token-usage-display",
-                                                            "commit":  "2695c1f3d43f399c2ecc19735a5ae1c88350bb4a",
+                                                            "commit":  "dc0ac1b346cfcd101b82a34be45af7dec2f5a49e",
                                                             "type":  "git"
                                                         }
                                          }
@@ -414,11 +414,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "1.0.5",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "1.0.6",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-browser-control",
-                                                            "commit":  "0f1f8de0cd1440f084fafe0e95ea795a12fe0355",
+                                                            "commit":  "6355b2fd32adb61665a562d34d4119b6a698c435",
                                                             "type":  "git"
                                                         }
                                          }
@@ -449,11 +449,11 @@
                                      },
                         "versions":  [
                                          {
-                                             "version":  "0.1.4",
-                                             "publishTimestamp":  1798103090,
+                                             "version":  "0.1.5",
+                                             "publishTimestamp":  1798628716,
                                              "source":  {
                                                             "url":  "https://gitee.com/bcrabbit/dsh-plugin-wechat-bridge",
-                                                            "commit":  "4cb69be48ad2c74b991fc9891414ca1a215a2b37",
+                                                            "commit":  "ae5a1c716c92d761a2fa09cc20389ab4a81daaee",
                                                             "type":  "git"
                                                         }
                                          }
